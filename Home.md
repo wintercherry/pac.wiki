@@ -5,6 +5,7 @@
 * Probably Californian or at the very least visited the W Coast
 * Start with Robinson Jeffers
 * Theme: something like "Is it better to stand facing the continent (meaning facing the East) or feeling the continent behind and face the Pacific"
+* Length: short, but unsure if excerpt or not
 
 ### Likely Candidates
 

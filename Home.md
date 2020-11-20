@@ -15,6 +15,10 @@
 * [Robert Frost - Once By the Pacific](https://www.poemhunter.com/poem/once-by-the-pacific)
 * [Robert Duncan - The Continent](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=29533) (see pt IV for the reason why this is a candidate)
 
+### Very Unlikely Candidates
+
+* [Robinson Jeffers - The Great Sunset](https://www.poemhunter.com/poem/the-great-sunset/)
+
 ### Ruled Out
 
 * [Robinson Jeffers - The Eye](https://www.poemhunter.com/poem/the-eye/)

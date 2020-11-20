@@ -19,6 +19,18 @@
 
 > It is fortunate to look westward as to look upward.
 
+[Robinson Jeffers - July Fourth By the Ocean](https://www.poemhunter.com/poem/july-fourth-by-the-ocean/)
+
+> The continent's a tamed ox, with all its mountains,
+
+> Powerful and servile; here is for plowland, here is
+
+> for park and playground, this helpless
+
+> Cataract for power; it lies behind us at heel
+
+> All docile between this ocean and the other.
+
 ### Unlikely Candidates
 
 * [Robert Frost - Once By the Pacific](https://www.poemhunter.com/poem/once-by-the-pacific)
